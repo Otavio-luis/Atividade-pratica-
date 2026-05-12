@@ -1,0 +1,23 @@
+body{
+    background-color: gray;
+    font-family: Arial;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+}
+
+section{
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+}
